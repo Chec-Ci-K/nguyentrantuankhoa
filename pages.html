@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGES - Hình ảnh</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 25px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .item {
+            width: 23%;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+        }
+
+        .item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .note {
+            margin-top: 8px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        a.back {
+            margin-top: 25px;
+            display: inline-block;
+            padding: 10px 15px;
+            background: orange;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Trang PAGES – 4 Hình Ảnh Kèm Ghi Chú</h1>
+
+    <div class="gallery">
+
+        <div class="item">
+            <img src="hinh1.jpg" alt="">
+            <div class="note"> doán xem </div>
+        </div>
+
+        <div class="item">
+            <img src="kisu.jpg" alt="">
+            <div class="note">Hình 2 – trình là gì?</div>
+        </div>
+
+        <div class="item">
+            <img src="kehoach.jpg" alt="">
+            <div class="note">Hình 3 – bao nhieu lâu bán dc 1 tỉ gói mè ?</div>
+        </div>
+
+        <div class="item">
+            <img src="traidep.jpg" alt="">
+            <div class="note">Hình 4 – LapBot</div>
+        </div>
+
+    </div>
+
+    <a class="back" href="index.html">← Quay lại trang chính</a>
+
+</body>
+</html>
